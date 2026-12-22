@@ -16,7 +16,49 @@ button.ghost{background:#262c42;color:#dfe3f2}button.small{padding:6px 10px;font
 pre{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.55;background:#0d111d;border-radius:10px;padding:11px;margin:11px 0;color:#d7dcf0;max-height:190px;overflow:auto}
 .meta{color:#8d96ad;font-size:12.5px}.empty{text-align:center;color:#8d96ad;padding:38px 8px}.pin{color:#ffd166}
 footer{text-align:center;color:#7d869e;padding:24px;font-size:14px}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(80px);background:#2ecc8f;color:#06281a;font-weight:700;padding:11px 18px;border-radius:99px;transition:.25s}#toast.show{transform:translateX(-50%)}
-</style></head><body><div class="wrap">
+</style><style id="premium-polish-v2">
+/* Premium polish v2: glass, gradient and glow. Original layout, hierarchy and text colours preserved. */
+:root{--pp2-a:#4f46e5;--pp2-b:#9333ea}
+html{scroll-behavior:smooth;scrollbar-color:#4f46e5 transparent}
+body{background-color:#10131c;color:#e8eaf2;min-height:100vh;background-image:radial-gradient(900px 520px at 12% -8%,rgba(108,92,231,0.2),transparent 62%),radial-gradient(820px 520px at 105% 108%,rgba(192,132,252,0.18),transparent 60%),linear-gradient(165deg,#10131c,#171233)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;mix-blend-mode:screen;background:radial-gradient(520px 340px at var(--pp2-x,50%) var(--pp2-y,-10%),rgba(108,92,231,0.15),transparent 70%)}
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:3px;pointer-events:none;z-index:9999;background:linear-gradient(90deg,#4f46e5,#9333ea)}
+::selection{background:#4f46e5;color:#fff}
+.wrap,header,main,footer{animation:pp2-in .55s ease both}
+@keyframes pp2-in{from{opacity:0}to{opacity:1}}
+h1,h2{letter-spacing:.01em;text-shadow:0 3px 26px rgba(108,92,231,0.45);overflow-wrap:anywhere}
+.card,.panel{backdrop-filter:blur(14px) saturate(1.25);-webkit-backdrop-filter:blur(14px) saturate(1.25);border-color:rgba(108,92,231,0.38);box-shadow:0 20px 50px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.09);transition:box-shadow .22s ease,border-color .22s ease}
+.card:hover,.panel:hover{box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(108,92,231,0.35),inset 0 1px 0 rgba(255,255,255,.12)}
+.snip{box-shadow:0 20px 50px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.09);transition:box-shadow .22s ease,border-color .22s ease}
+.snip:hover{border-color:rgba(108,92,231,0.38);box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(108,92,231,0.35),inset 0 1px 0 rgba(255,255,255,.12)}
+button,.btn{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease,border-color .18s ease}
+button:not(:disabled),.btn{cursor:pointer}
+button:not(.ghost):not(.danger){background-image:linear-gradient(135deg,#4f46e5,#9333ea);color:#fff;border:1px solid rgba(255,255,255,.30);font-weight:700;box-shadow:0 10px 26px rgba(108,92,231,0.38),inset 0 1px 0 rgba(255,255,255,.35)}
+button:not(:disabled):hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 14px 32px rgba(108,92,231,0.34)}
+button:not(:disabled):active,.btn:active{transform:translateY(0) scale(.98)}
+button:disabled{cursor:not-allowed}
+input:not([type=file]):not([type=checkbox]):not([type=radio]),select,textarea{transition:border-color .18s ease,box-shadow .18s ease}
+input:not([type=file]):not([type=checkbox]):not([type=radio]):focus,select:focus,textarea:focus{border-color:#4f46e5;box-shadow:0 0 0 4px rgba(108,92,231,0.25)}
+button:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(108,92,231,0.65);outline-offset:2px}
+a{text-underline-offset:3px;transition:filter .18s ease}
+a:hover{filter:brightness(1.15)}
+canvas{max-width:100%;height:auto;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.09)}
+img,video,svg{max-width:100%}
+pre{border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 20px 50px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.09)}
+code{overflow-wrap:anywhere}
+table{max-width:100%}
+th{letter-spacing:.04em}
+tbody tr{transition:background-color .15s ease}
+tbody tr:hover{background-color:rgba(108,92,231,0.08)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#4f46e5,#9333ea);border-radius:99px}
+@media(max-width:640px){button,.btn{min-height:40px}input:not([type=file]):not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px}canvas{max-width:96vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}button:not(:disabled):hover,.btn:hover{transform:none}}
+
+</style>
+<script id="premium-polish-v2-glow">(function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;var raf=0;addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){raf=0;var s=document.documentElement.style;s.setProperty('--pp2-x',e.clientX+'px');s.setProperty('--pp2-y',e.clientY+'px');});},{passive:true});})();</script>
+</head><body><div class="wrap">
 <header><h1>📋 Clipboard Vault</h1><p>The snippets you keep re-typing — addresses, templates, commands, links — one click from your clipboard.</p></header>
 <div class="grid">
 <section class="card"><h2 style="margin-top:0" id="formTitle">Save a snippet</h2>
